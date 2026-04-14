@@ -24,15 +24,8 @@ estiverem VISITADAs, teremos o labirinto completo.
 ### 4. Retorno dos dados
 Retornar uma matriz bidimensional grid[x][y], na qual cada posição contém uma instância do objeto Cell, representando uma célula do labirinto.
 
-### 5. Visualização em ASCII
-Exibir uma pré-visualização do labirinto em formato ASCII no terminal.
 
-O sistema deve incluir um menu interativo com as seguintes opções:
 
-1. Gerar um novo labirinto
-2. Exibir o caminho entre a entrada e a saída
-3. Alterar a cor da visualização
-4. Encerrar o programa
 
 ### 6. Gerar o output_maze.txt
 Implementar um interpretador que percorra a matriz, que contem o labirinto, célula por célula e lendo as informações de paredes de cada Cell.
