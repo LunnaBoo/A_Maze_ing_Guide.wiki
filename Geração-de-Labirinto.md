@@ -3,8 +3,6 @@
 2. Marcar bordas e 42 central como visitadas (quando aplicável).
 3. A partir disso, gerar o labirinto com o algoritmo escolhido.
 4. Retornar o output com os dados do labirinto
-5. Visualização em ASCII
-6. Gerar o output_maze.txt
 
 ### 1. Gerar o grid
 Será usado o método generate_grid da classe MazeGenerator para gerar o grid usando a classe Cell, que
@@ -23,30 +21,3 @@ estiverem VISITADAs, teremos o labirinto completo.
 
 ### 4. Retorno dos dados
 Retornar uma matriz bidimensional grid[x][y], na qual cada posição contém uma instância do objeto Cell, representando uma célula do labirinto.
-
-
-
-
-### 6. Gerar o output_maze.txt
-Implementar um interpretador que percorra a matriz, que contem o labirinto, célula por célula e lendo as informações de paredes de cada Cell.
-
-Esses dados devem ser:
-
-- Convertidos para formato binário
-- Posteriormente convertidos para hexadecimal
-- Gravados no arquivo output_maze.txt
-
-Após isso:
-- Inserir três quebras de linha
-- Escrever as coordenadas do ponto de entrada no formato x,y
-- Escrever as coordenadas do ponto de saída no formato x,y
-
-Em seguida:
-- Inserir mais uma quebra de linha
-- Escrever o caminho do Entry point até Exit point no formato de direções, onde cada letra representa um movimento naquela direção, por exemplo:
-  NSEWNSWNSEW \
-  Onde:
-    - N = North (Norte)
-    - S = South (Sul)
-    - W = West (Oeste)
-    - E = East (Leste)
