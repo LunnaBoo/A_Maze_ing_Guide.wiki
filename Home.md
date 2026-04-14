@@ -9,7 +9,7 @@ Dito isso, vamos falar sobre o desenvolvimento. Esse projeto é dividido em **du
 É fácil cair na armadilha de pensar que a visualização pode ser deixada para depois, que é menos importante. Não é. \
 Por isso, leve em consideração essa informação e **se planeje** bem. Quebre essas funcionalidades em pequenas tarefas, e então as quebre em tarefas ainda menores.
 
-Esse guia será dividido em uma página de instruções gerais, e outras de instruções específicas para cada parte do projeto.
+Esse guia será dividido entre as instruções gerais, logo abaixo, e páginas de instruções mais detalhadas específicas para cada parte do projeto.
 
 # Instruções Gerais
 ## Etapas:
