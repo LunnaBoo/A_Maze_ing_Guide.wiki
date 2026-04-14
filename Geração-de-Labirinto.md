@@ -1,3 +1,5 @@
+Antes de ler, mantenha em mente que sempre que me referir a "célula" me refiro a um "quadrado" do grid/labirinto, mas também a um OBJETO da classe Cell, que será usada para representar cada célula do labirinto. A classe Cell é importante para essa implementação e guarda atributos como: sua posição no grid/labirinto, se foi visitada ou não, e paredes para todas as direções marcadas como abertas ou fechadas.
+
 # Etapas
 1. Gerar o grid.
 2. Marcar bordas e 42 central como visitadas (quando aplicável).
