@@ -39,7 +39,8 @@ Algo importante de se levar em consideração é que nosso grid, nos moldes que 
 # Sobre a geração de labirinto em si
 Tudo que nosso algortimo fará será:
 1. Receber o grid gerado pelo método responsável por gerar o grid.
-2. Abrir as paredes do grid de maneira a formar um labirinto. \
+2. Abrir as paredes do grid de maneira a formar um labirinto.
+
 A seguir, falarei sobre o algoritmo de DFS, ou Depth-first-search. Mesmo que decida usar outro, a leitura ainda pode ser útil para aprofundar o entendimento a respeito da funcionalidade.
 
 # Deph-first-search Algorithm
