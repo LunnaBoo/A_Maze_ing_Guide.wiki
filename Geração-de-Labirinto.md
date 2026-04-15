@@ -39,7 +39,8 @@ Algo importante de se levar em consideração é que nosso grid, nos moldes que 
 Perceba, o grid final, retornado por este método de geração de grid, não pode ser como o do print acima. \
 O grid final, que será passado ao método de geração de labirinto, deve se parecer com isto:
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/64aa87b4-a760-40f1-b893-55a41b361ba7" /> \
-O grid **precisa** ter o padrão 42 em seu centro. Caso não tenha espaço o suficiente no grid para coloca-lo, deve-se retornar erro. Ignorando os Entry e Exit points por enquanto, afinal, eles não são relevantes para a geração do grid.
+O grid **precisa** ter o padrão 42 em seu centro. Caso não tenha espaço o suficiente no grid para coloca-lo, deve-se retornar erro. Ignorando os Entry e Exit points por enquanto, afinal, eles não são relevantes para a geração do grid. \
+Note também que em labirintos com números pares o padrão 42 será colocado ou 1 para esquerda ou 1 para direita. Nesse caso, não é possível coloca-lo perfeitamente no meio. Por isso, é aceitável que ele fique do jeito que está no print.
 
 # Sobre a geração de labirinto em si
 Tudo que nosso algortimo fará será:
