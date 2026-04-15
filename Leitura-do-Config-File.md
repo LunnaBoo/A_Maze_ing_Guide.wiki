@@ -1,4 +1,5 @@
-Antes de tudo, precisamos ler o arquivo de configuração, um .txt. O que precisamos fazer:
+Antes de tudo, precisamos ler o arquivo de configuração, um .txt. Está é a primeira etapa do desenvolvimento. \
+O que precisamos fazer:
 1. Ler o config.txt, checar se é um arquivo válido e retornar um dict[str, str].
 2. Receber o output anterior e converter todos os valores para seus respectivos tipos de dados.
 
