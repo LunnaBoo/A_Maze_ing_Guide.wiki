@@ -69,4 +69,4 @@ Pense no DFS como a cobrinha do jogo da cobrinha, Snake Game, mas ao invés de s
    4. Se não existir nenhuma vizinha:
       1. Desempilhar. Remova o último item da stack.
 
-Ou seja, o grid, que antes do algoritmo agir, tinha apenas células **não visitadas** (exceto pelo 42 central), agora tem **todas** as células marcadas como **visitadas**. 
+Ou seja, o grid, que antes do algoritmo agir tinha apenas células **não visitadas** (exceto pelo 42 central), agora tem **todas** as células marcadas como **visitadas**.
