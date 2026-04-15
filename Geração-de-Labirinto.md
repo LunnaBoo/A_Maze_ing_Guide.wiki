@@ -69,7 +69,8 @@ Pense no DFS como a cobrinha do jogo da cobrinha, Snake Game, mas ao invés de s
    4. Se não existir nenhuma vizinha:
       1. Desempilhar. Remova o último item da stack.
 
-Ou seja, o grid, que antes do algoritmo agir tinha apenas células **não visitadas** (exceto pelo 42 central), agora tem **todas** as células marcadas como **visitadas**. \
+Ou seja, o grid, que antes do algoritmo agir tinha apenas células **não visitadas** (exceto pelo 42 central), agora tem **todas** as células marcadas como **visitadas**.
+
 Após nosso método de geração de labirinto, algo assim será o resultado:
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/967c0c02-b5d5-4be4-ae1a-f33a435022bf" /> \
 Com isso, temos um labirinto **perfeito**. Muita atenção, ainda não somos capazes de gerar labirintos imperfeitos. Este algoritmo é capaz de gerar apenas labirintos perfeitos, com um único caminho entre Entry e Exit points.
