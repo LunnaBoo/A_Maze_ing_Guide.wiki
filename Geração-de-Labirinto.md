@@ -36,6 +36,11 @@ Dito isso, o mais importante é entender que este grid funciona tal qual um plan
 
 Algo importante de se levar em consideração é que nosso grid, nos moldes que descrevi, é acessado através de [y][x] ao invés de [x][y]. Então, se quero acessar a célula na posição 2.4, x=2, y=4, preciso escrever grid[4][2], ou grid[y][x]. Caso isso pareça confuso, pesquise mais detalhes sobre essa estrutura de dados e tudo ficará mais claro.
 
+Perceba, o grid final, retornado por este método de geração de grid, não pode ser como o do print acima. \
+O grid final, que será passado ao método de geração de labirinto, deve se parecer com isto:
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/64aa87b4-a760-40f1-b893-55a41b361ba7" /> \
+O grid **precisa** ter o padrão 42 em seu centro. Caso não tenha espaço o suficiente no grid para coloca-lo, deve-se retornar erro. Ignorando os Entry e Exit points por enquanto, afinal, eles não são relevantes para a geração do grid.
+
 # Sobre a geração de labirinto em si
 Tudo que nosso algortimo fará será:
 1. Receber o grid gerado pelo método responsável por gerar o grid.
@@ -44,4 +49,24 @@ Tudo que nosso algortimo fará será:
 A seguir, falarei sobre o algoritmo de DFS, ou Depth-first-search. Mesmo que decida usar outro, a leitura ainda pode ser útil para aprofundar o entendimento a respeito da funcionalidade.
 
 # Deph-first-search Algorithm
-a
+Esse algoritmo é utilizado para atravessar, ou procurar em, estruturas de dados como árvores e grafos. Ele começa num nó inicial e não para enquanto não atravessar a estrutura inteira. Ele avança para um dos nós vizinhos ao inicial, o marca como visitado, e então para o nó vizinho deste nó atual, e assim vai até chegar em um nó que esteja cercado por nós já visitados. \
+A regra é que não é permitido visitar o mesmo nó duas vezes, então, nesse caso, o DFS usa backtracking, ele refaz seus passos. Volta ao nó anterior, checa se tem vizinhos não visitados, se não, volta mais uma vez até retornar a uma posição que tenha algum vizinho não visitado.
+
+Pense no DFS como a cobrinha do jogo da cobrinha, Snake Game, mas ao invés de se mover ela apenas cresce, se expande a partir do ponto de partida. Ela começa andando pelo mapa até eventualmente se enfiar em si mesma, mas quando isso acontece ela retorna até a última posição em que ainda havia saída e segue o jogo até preencher o mapa inteiro.
+
+### Etapas para Implementação:
+1. Escolher a célula inicial.
+2. Marca-la como visitada.
+3. Colocar na stack.
+4. While loop: Enquanto stack não estiver vazia:
+   1. célula_atual = topo da stack.
+   2. Pegar células NÃO VISITADAS vizinhas a atual.
+   3. Se existir alguma vizinha:
+      1. Escolher uma vizinha aleatoriamente.
+      2. Remover paredes entre atual e vizinha.
+      3. Marcar vizinha como visitada.
+      4. Empilhar vizinha. Adicione-a a stack.
+   4. Se não existir nenhuma vizinha:
+      1. Desempilhar. Remova o último item da stack.
+
+Ou seja, o grid, que antes do algoritmo agir, tinha apenas células **não visitadas** (exceto pelo 42 central), agora tem **todas** as células marcadas como **visitadas**. 
