@@ -14,7 +14,7 @@ Esse guia será dividido entre as instruções gerais, logo abaixo, e páginas d
 # Instruções Gerais
 ## Etapas:
 1. Parse config file [[1. Leitura do Config File]]
-2. MazeGenerator class (O que gera o labirinto) [[2. Geração do Labirinto]]
+2. MazeGenerator class (O que gera o labirinto) [[2. Geração de Labirinto]]
 3. Validação das regras estruturais do labirinto
 4. Gerar o Output file output_maze.txt [[Codificador]]
 5. Printar no terminal representação visual [[3. Visualização]]
