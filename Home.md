@@ -16,7 +16,7 @@ Esse guia será dividido entre as instruções gerais, logo abaixo, e páginas d
 1. Parse config file [[1. Leitura do Config File]]
 2. MazeGenerator class (O que gera o labirinto) [[2. Geração de Labirinto]]
 3. Printar no terminal representação visual [[3. Visualização]]
-4. Gerar o Output file output_maze.txt [[Codificador]]
+4. Gerar o Output file output_maze.txt [[4. Codificador]]
 5. Disponibilizar o mazegen como pacote reutilizável 
 
 ## Pontos importantes a se considerar desde o começo:
