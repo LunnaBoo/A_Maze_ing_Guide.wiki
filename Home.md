@@ -12,7 +12,7 @@ Por isso, leve em consideração essa informação e **se planeje** bem. Quebre 
 Esse guia será dividido entre as instruções gerais, logo abaixo, e páginas de instruções mais detalhadas específicas para cada parte do projeto.
 
 # Instruções Gerais
-## Etapas:
+## Etapas principais:
 1. Parse config file [[1. Leitura do Config File]]
 2. MazeGenerator class (O que gera o labirinto) [[2. Geração de Labirinto]]
 3. Printar no terminal representação visual [[3. Visualização]]
