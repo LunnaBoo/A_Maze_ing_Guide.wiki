@@ -1,3 +1,11 @@
+Implementar um interpretador que percorra a matriz, que contem o labirinto, célula por célula e lendo as informações de paredes de cada Cell.
+
+Esses dados devem ser:
+
+- Convertidos para formato binário
+- Posteriormente convertidos para hexadecimal
+- Gravados no arquivo output_maze.txt
+
 De acordo com o subject, devemos converter cada célula para sua representação hexadecimal. Antes de fazer isso devemos ativar os bits certos para cada célula. 
 
 O LSB (Least significant bit), representa o north, seguido de east, south e west. 
@@ -29,7 +37,7 @@ Hexadecimal é base 16, vai de 0 a 15, 0-9, A-F.
 Como nós só temos 4 bits, o máximo seria 1111 = 15. Por isso encaixa perfeitamente em 1 digito
 hexadecimal.
 
-Devemos convertelo para sua representação hexadecimal. Uma maneira simples de converter para hexadecimal é 
+Devemos converte-lo para sua representação hexadecimal. Uma maneira simples de converter para hexadecimal é 
 interpretando que, o número retornado pela mascara de bits é o "índice" de uma lista de caracteres 	hexadecimal. Ou seja dessa listagem hexadecimal: 0-9, A-F eu preciso do indice 
 13 que no caso seria a letra D. 
 Isso funciona porque a mascara de bits só vai retornar inteiros de 0 a 15, claro se feita corretamente.
