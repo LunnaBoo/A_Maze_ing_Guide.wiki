@@ -54,7 +54,7 @@ refatorar tudo.
 - README.md.
 
 ## Ferramentas:
-- Poetry (virtual environment + instalar dependências.
+- Poetry (virtual environment + instalar dependências).
 - MiniLibX(MLX) - Opcional para gerar o visual
 - Unittest ou Pytest
 - Flake8
