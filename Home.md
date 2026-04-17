@@ -50,7 +50,7 @@ refatorar tudo.
 - .gitignore (Muito útil).
 - output_maze.txt, output do programa.
 - mazegen.tar.gz / mazegen.whl (pacote com versao final do MazeGenerator)
-- Diretório mazegen - Source code usado para buildar o pacote, o arquivo acima.
+- Diretório mazegen - Source code usado para buildar o pacote.
 - README.md.
 
 ## Ferramentas:
