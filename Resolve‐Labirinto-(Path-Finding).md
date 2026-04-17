@@ -29,4 +29,13 @@ Pseudo-código:
       4. Marcamos vizinho como **visitado**.
       5. Adicionamos ao dicionário a célula vizinha como chave e uma tupla contendo a **célula atual** e a **direção** como valor.
       6. Adicionamos a célula vizinha à **fila**.
-7. Retornamos uma lista vazia. (Essa linha só irá executar caso a fila se esvazie e a posição alvo não seja encontrada. Ou seja, isso só acontece caso algum erro seja cometido na validação do labirinto, fazendo com que o ponto Exit não esteja numa coordenada válida). 
+7. Retornamos uma lista vazia. (Essa linha só irá executar caso a fila se esvazie e a posição alvo não seja encontrada. Ou seja, isso só acontece caso algum erro seja cometido na validação do labirinto, fazendo com que o ponto Exit não esteja numa coordenada válida).
+
+## Sobre o backtracking
+O método de backtracking será o responsável por de fato retornar o caminho entre Entry e Exit, então é importante prestar atenção ao seu tipo de retorno. Esse caminho será utilizado não apenas na [[3. Visualização]], mas também no [[4. Codificador]]. \
+E para o codificador funcionar, precisamos das direções a serem seguidas no labirinto para ir do Entry ao Exit point. Enquanto para a visualização precisamos das posições das células que fazem parte do caminho. \
+Por isso, é importante ser inteligente quanto a implementação de tudo nesta página. Da maneira que descrevi até então, você deverá conseguir as direções e a lista de posições das células, ou nesse caso o objeto inteiro. Dessa forma, você resolve o problema da visualização e do codificador de uma vez. \
+Minha recomendação é que o método de backtracking retorne o caminho em forma de uma **lista de tuplas**, tuplas que contenham Cell e str. Cell, sendo o objeto, uma das células que fazem parte do caminho, e str a direção.
+
+De resto, não tem muito mistério nesse método, é só percorrer o seu dicionário célula a célula, em outras palavras, posição a posição, até chegar no start, que será None, e então retornar tudo. \
+É importante mencionar que o resultado estará na **ordem contrária**, já que iremos percorrer o caminho do Exit para o Entry, refazendo os passos. Não se esqueça desse fato, evite bugs bobos.
