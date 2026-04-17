@@ -28,5 +28,5 @@ Pseudo-código:
       3. Com as posições do vizinho no labirinto, declaramos uma variável para a célula vizinha, o objeto.
       4. Marcamos vizinho como **visitado**.
       5. Adicionamos ao dicionário a célula vizinha como chave e uma tupla contendo a **célula atual** e a **direção** como valor.
-      6. Adicionamos a **fila** a célula vizinha.
+      6. Adicionamos a célula vizinha à **fila**.
 7. Retornamos uma lista vazia. (Essa linha só irá executar caso a fila se esvazie e a posição alvo não seja encontrada. Ou seja, isso só acontece caso algum erro seja cometido na validação do labirinto, fazendo com que o ponto Exit não esteja numa coordenada válida). 
