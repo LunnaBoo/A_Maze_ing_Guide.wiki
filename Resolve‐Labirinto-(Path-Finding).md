@@ -20,4 +20,13 @@ Pseudo-código:
    1. Definimos o primeiro item da fila como uma variável de célula atual.
    2. Se a coordenada da célula atual for igual a coordenada de Exit point:
       1. Retornamos nosso método de backtracking, passando **tracking**, que é nosso dicionário, e a célula atual como parâmetro.
-   3.
+   3. Definimos em variáveis as posições **x** e **y** da célula atual, chamaremos de cx e cy, por exemplo.
+   4. Definimos uma variável para a célula vizinha igual ao retorno do nosso método que encontra o vizinho mais pŕoximo.
+   5. Enquanto essa variável não for None: (Este loop irá iterar por todos os vizinhos que encontrar).
+      1. Chamamos novamente nosso método de encontrar vizinhos e o colocamos na mesma variável.
+      2. Fazemos unpacking da **direção**, **x** e **y** referentes ao vizinho. Lembrando, este método retorna uma tupla de str, primeira letra da direção para qual o vizinho está em relação a célula atual, e sua coordenada. Chamaremos **x** e **y** da célula vizinha como **nx** e **ny**.
+      3. Com as posições do vizinho no labirinto, declaramos uma variável para a célula vizinha, o objeto.
+      4. Marcamos vizinho como **visitado**.
+      5. Adicionamos ao dicionário a célula vizinha como chave e uma tupla contendo a **célula atual** e a **direção** como valor.
+      6. Adicionamos a **fila** a célula vizinha.
+7. Retornamos uma lista vazia. (Essa linha só irá executar caso a fila se esvazie e a posição alvo não seja encontrada. Ou seja, isso só acontece caso algum erro seja cometido na validação do labirinto, fazendo com que o ponto Exit não esteja numa coordenada válida). 
