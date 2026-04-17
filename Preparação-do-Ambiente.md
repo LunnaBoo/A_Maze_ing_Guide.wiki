@@ -19,15 +19,14 @@ Organização de pastas:
 Makefile:
 
 Na preparação do makefile, você deve ter em mente que não é obrigatório o uso de venv (ambientes virtuais) porém
-nós recomendamos fortemente o uso deles, visto que disponibilizaremos nosso MazeGenerator para você usar como base no desenvolvimento da parte gráfica do projeto e não perder tempo esperando o seu MazeGenerator ficar pronto. É importante você instalar nosso mazegen.whl numa venv para não comprometer a instalação principal do python na sua maquina. 
-
-O Makefile deve seguir as regras que estão no subject:
+nós recomendamos fortemente o uso deles. \
+O Makefile deve seguir as regras que estão no subject: \
 install, run, debug, clean e lint, são mandatórios e você deve tê-las funcionais no seu makefile. 
 
 Quando você roda o makefile, ele NÃO sabe que esta em uma venv, então você deve garantir que ele sempre
 vai entrar em uma venv se houver e executar o comando passado, se não ele cria uma venv, instala as dependências e finalmente executa o comando passado.
 
-Recomendo começar pelo install, que basicamente deve criar um ambiente virtual, entrar nele e instalar as dependências do projeto que estarão no pyproject.toml ou no requirements.txt. Se optar pelo uso do pyproject.toml com poetry, garanta que ao rodar o make install, o script instalara o poetry dentro da venv. Garanta que as versões do python e nome do pacote estejam corretas no pyproject.toml, pois o make install vai falhar se esse arquivo não estiver de acordo.
+Recomendo começar pelo install, que basicamente deve criar um ambiente virtual, entrar nele e instalar as dependências do projeto que estarão no pyproject.toml ou no requirements.txt. Se optar pelo uso do pyproject.toml com poetry, garanta que ao rodar o make install, o script instalará o poetry dentro da venv. Garanta que as versões do python e nome do pacote estejam corretas no pyproject.toml, pois o make install vai falhar se esse arquivo não estiver de acordo.
 
 Depois você pode fazer os outros comandos, que eu recomendo ir direto para o lint que é o que você mais vai usar,
 para verificar o Flake8 e o Mypy com as flags mencionadas no subject.
