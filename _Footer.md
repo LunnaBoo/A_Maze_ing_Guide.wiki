@@ -1,0 +1,1 @@
+_Guia feito por [LunnaBoo](https://github.com/LunnaBoo) e [Thalles Sampaio](https://github.com/thallesSampaio)_
